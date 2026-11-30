@@ -1,7 +1,8 @@
 🏦 Bank Customer Churn Analysis Project
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python)
-https://img.shields.io/badge/NumPy-Data%20Analysis-orange?logo=numpy
-https://img.shields.io/badge/Pandas-Data%20Processing-green?logo=pandas
+![NumPy](https://img.shields.io/badge/NumPy-Data%20Analysis-orange?logo=numpy)
+
+![Pandas](https://img.shields.io/badge/Pandas-Data%20Processing-green?logo=pandas)
 ---
 
  📌 Project Overview
